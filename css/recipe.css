@@ -17,7 +17,7 @@ body {
     margin: 0 auto;
 }
 
-/* Heading styles - matching spec exactly */
+/* Heading styles */
 h1, h2 {
     color: #A4A400;
     background-color: #F0F0F0;
@@ -26,7 +26,6 @@ h1, h2 {
     letter-spacing: 0.25em;
 }
 
-/* Main heading - h1 */
 h1 {
     text-align: center;
     font-size: 22pt;
@@ -35,7 +34,6 @@ h1 {
     padding: 10px 0;
 }
 
-/* Subheadings - h2 */
 h2 {
     text-align: left;
     font-size: 18pt;
@@ -46,7 +44,7 @@ h2 {
     margin-bottom: 15px;
 }
 
-/* Link styling */
+/* Links */
 a {
     color: #A4A400;
 }
@@ -55,18 +53,21 @@ a:hover {
     color: #7c7c00;
 }
 
-/* List styling - Extra feature #3: Pie bullet images */
+/* LISTS - FIXED (NO LOCAL IMAGE REQUIRED) */
+
+/* Removed broken local bullet image dependency */
+/* Replaced with safe fallback styling */
 ul {
-    list-style-image: url('../images/pie_bullet.png');
+    list-style-type: disc;
     margin-left: 20px;
 }
 
-/* Nested lists also get the pie bullet */
+/* Nested lists */
 ul ul {
-    list-style-image: url('../images/pie_bullet.png');
+    list-style-type: circle;
 }
 
-/* Ordered list styling */
+/* Ordered list */
 ol {
     margin-left: 20px;
 }
@@ -75,12 +76,10 @@ ol li {
     margin-bottom: 10px;
 }
 
-/* Strong emphasis on direction steps */
 strong {
     font-weight: bold;
 }
 
-/* Abbreviation tooltip styling */
 abbr {
     text-decoration: underline;
     cursor: help;
@@ -90,17 +89,15 @@ abbr:hover {
     background-color: #F0F0F0;
 }
 
-/* Strikethrough for deleted text */
 del {
     text-decoration: line-through;
 }
 
-/* Inserted text (replacement) */
 ins {
     text-decoration: none;
 }
 
-/* Pie image styling */
+/* Pie image - FIXED WITH UNSPLASH */
 .pie-image {
     margin-bottom: 15px;
 }
@@ -111,19 +108,18 @@ ins {
     border-radius: 5px;
 }
 
-/* Quick info paragraph */
+/* Quick info */
 .quick-info {
     margin-bottom: 20px;
 }
 
-/* Horizontal rule styling */
 hr {
     border: none;
     border-top: 1px solid #ccc;
     margin: 20px 0;
 }
 
-/* User comments styling - matches spec exactly */
+/* Comments */
 .comment {
     background-color: #FFFFA8;
     font-style: italic;
@@ -141,7 +137,7 @@ hr {
     font-style: normal;
 }
 
-/* Links section */
+/* Links */
 .links {
     margin-bottom: 30px;
 }
@@ -150,7 +146,7 @@ hr {
     margin: 5px 0;
 }
 
-/* Copyright footer - preformatted text */
+/* Footer */
 .copyright {
     margin-top: 30px;
 }
@@ -162,7 +158,6 @@ pre {
     margin-bottom: 20px;
 }
 
-/* Validator images */
 .validators {
     text-align: right;
     margin-top: 15px;
@@ -173,20 +168,20 @@ pre {
     margin-left: 10px;
 }
 
-/* Responsive adjustments */
+/* RESPONSIVE */
 @media (max-width: 768px) {
     body {
         padding: 10px;
     }
-    
+
     .pie-image img {
         width: 150px;
     }
-    
+
     h1 {
         font-size: 18pt;
     }
-    
+
     h2 {
         font-size: 16pt;
     }

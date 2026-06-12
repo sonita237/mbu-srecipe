@@ -3,176 +3,155 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mac Recipe</title>
+    <title>Grandma's Lemon Meringue Pie</title>
 
-    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/recipe.css">
 
-    <link rel="preconnect" href="https://images.unsplash.com">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Favicon replaced (no images folder needed) -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>PIE</text></svg>">
 </head>
 
 <body>
+    <div class="container">
 
-    <!-- Header -->
-    <header>
-        <nav class="navbar">
-            <div class="logo">🍽️ Mac Recipe</div>
+        <!-- Main Heading -->
+        <header>
+            <h1>Grandma's Lemon Meringue Pie</h1>
+        </header>
 
-            <ul class="nav-links">
-                <li><a href="#">Home</a></li>
-                <li><a href="#recipes">Recipes</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="pie.html">Chicken Pie</a></li>
+        <!-- Pie Image (UNSPLASH) -->
+        <div class="pie-image">
+            <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=900&q=80"
+                 alt="Grandma's Lemon Meringue Pie">
+        </div>
+
+        <!-- Quick Info -->
+        <div class="quick-info">
+            <p>One 9-inch pie<br>
+            30 Min - Prep time<br>
+            10 Min - Cook time<br>
+            40 Min - Total<br>
+            8 Servings</p>
+        </div>
+
+        <hr>
+
+        <!-- Ingredients Section -->
+        <section class="ingredients">
+            <h2>INGREDIENTS</h2>
+            <ul>
+                <li>1 cup white sugar</li>
+                <li>2 <abbr title="tablespoons">tbsp</abbr> all-purpose flour</li>
+                <li>3 <abbr title="tablespoons">tbsp</abbr> cornstarch</li>
+                <li>1/4 <abbr title="teaspoon">tsp</abbr> salt</li>
+                <li>1 1/2 cups water</li>
+                <li>2 lemons, juiced and zested</li>
+                <li>2 <abbr title="tablespoons">tbsp</abbr> butter</li>
+                <li>4 egg yolks, beaten</li>
+                <li>1 (9 inch) pie crust, baked</li>
+                <li>4 egg whites</li>
+                <li>6 <abbr title="tablespoons">tbsp</abbr> white sugar</li>
             </ul>
-        </nav>
-    </header>
+        </section>
 
-    <!-- Hero Section -->
-    <section class="hero">
+        <hr>
 
-        <div class="hero-content">
-            <h1>Discover Delicious Homemade Recipes</h1>
+        <!-- Directions Section -->
+        <section class="directions">
+            <h2>DIRECTIONS</h2>
+            <ol>
+                <li><strong>Preheat Oven:</strong> Preheat oven to 350 degrees F (175 degrees C).</li>
+
+                <li>
+                    <strong>Make Lemon Filling:</strong>
+                    <ul>
+                        <li>Whisk together sugar, flour, cornstarch, salt.</li>
+                        <li>Add water, lemon juice, and zest.</li>
+                        <li>Cook until thickened.</li>
+                        <li>Stir in butter.</li>
+                        <li>Add egg yolks and combine.</li>
+                        <li>Pour into baked crust.</li>
+                    </ul>
+                </li>
+
+                <li>
+                    <strong>Make Meringue:</strong>
+                    <ul>
+                        <li>Whip egg whites until foamy.</li>
+                        <li>Add sugar gradually.</li>
+                        <li>Whip until stiff peaks form.</li>
+                        <li>Spread over pie.</li>
+                    </ul>
+                </li>
+
+                <li><strong>Bake:</strong> Bake until golden brown.</li>
+            </ol>
 
             <p>
-                Explore tasty meals, healthy dishes,
-                and easy-to-follow recipes for every occasion.
+                This is our favorite recipe here at Granny's Pies.
+                It has been enjoyed by pie fans for many years.
+                It's Granny's favorite! We hope you'll find that this recipe is delicious and also easy to follow;
+                it's a piece of <del>cake</del> <ins>pie</ins>!
             </p>
+        </section>
 
-            <a href="#recipes" class="btn">
-                Explore Recipes
-            </a>
-        </div>
+        <hr>
 
-    </section>
+        <!-- User Comments -->
+        <section class="comments">
+            <h2>USER COMMENTS</h2>
 
-    <!-- Featured Recipes -->
-    <section id="recipes" class="recipes">
-
-        <h2>Featured Recipes</h2>
-
-        <div class="recipe-grid">
-
-            <div class="recipe-card">
-                <img
-                    src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
-                    alt="Pizza"
-                >
-
-                <div class="recipe-content">
-                    <h3>Classic Pizza</h3>
-
-                    <p>
-                        Crispy crust topped with fresh ingredients and cheese.
-                    </p>
-
-                    <a href="#" class="card-btn">Read More</a>
-                </div>
+            <div class="comment">
+                <p>This is a very fun recipe to follow...</p>
+                <p class="comment-author">- Emilie S.</p>
             </div>
 
-            <div class="recipe-card">
-                <img
-                    src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80"
-                    alt="Pasta"
-                >
-
-                <div class="recipe-content">
-                    <h3>Creamy Pasta</h3>
-
-                    <p>
-                        Rich and flavorful pasta perfect for family dinners.
-                    </p>
-
-                    <a href="#" class="card-btn">Read More</a>
-                </div>
+            <div class="comment">
+                <p>Q: What do you call an ape who loves pie? A: A meringue-utan.</p>
+                <p class="comment-author">- Vickie K.</p>
             </div>
 
-            <div class="recipe-card">
-                <img
-                    src="https://images.unsplash.com/photo-1604908176997-431221e2b47f?auto=format&fit=crop&w=800&q=80"
-                    alt="Chicken Pie"
-                >
-
-                <div class="recipe-content">
-                    <h3>Chicken Pie</h3>
-
-                    <p>
-                        Golden flaky pastry filled with creamy chicken goodness.
-                    </p>
-
-                    <a href="pie.html" class="card-btn">View Recipe</a>
-                </div>
+            <div class="comment">
+                <p>This site can really engage my interest. This pie is <strong>number one</strong>.</p>
+                <p class="comment-author">- Jean-Luc Piccard</p>
             </div>
+        </section>
 
-        </div>
+        <hr>
 
-    </section>
+        <!-- Links -->
+        <section class="links">
+            <h2>LINKS</h2>
+            <p>
+                <a href="https://www.google.com/search?q=lemon+meringue+pie+recipe">
+                    Search for other lemon meringue pie recipes
+                </a>
+            </p>
+            <p><a href="index.html">Home</a></p>
+        </section>
 
-    <!-- About -->
-    <section id="about" class="about">
+        <!-- Footer -->
+        <footer class="copyright">
+            <pre>
+Copyright © 2012 Granny's Pies
+    A Granny's Pies Production
+        All rights reserved
+            </pre>
 
-        <div class="about-container">
-
-            <div class="about-image">
-                <img
-                    src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
-                    alt="Cooking"
-                >
+            <!-- Validators (unchanged, external images kept as-is) -->
+            <div class="validators">
+                <a href="http://validator.w3.org/check/referer">
+                    <img src="http://www.rose-hulman.edu/class/css/csse290-WebProgramming/images/w3c-html.png"
+                         alt="HTML5 Validator">
+                </a>
+                <a href="http://jigsaw.w3.org/css-validator/check/referer">
+                    <img src="http://www.rose-hulman.edu/class/css/csse290-WebProgramming/images/w3c-css.png"
+                         alt="CSS Validator">
+                </a>
             </div>
+        </footer>
 
-            <div class="about-content">
-                <h2>About Mac Recipe</h2>
-
-                <p>
-                    Mac Recipe is dedicated to helping food lovers discover
-                    delicious meals from around the world. Whether you're a
-                    beginner or an experienced cook, you'll find inspiration
-                    for your next meal.
-                </p>
-
-                <p>
-                    Our mission is to make cooking simple, enjoyable,
-                    and accessible for everyone.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Newsletter -->
-    <section class="newsletter">
-
-        <h2>Get New Recipes Weekly</h2>
-
-        <p>
-            Subscribe to receive the latest recipes and cooking tips.
-        </p>
-
-        <form>
-            <input
-                type="email"
-                placeholder="Enter your email"
-                required
-            >
-
-            <button type="submit">
-                Subscribe
-            </button>
-        </form>
-
-    </section>
-
-    <!-- Footer -->
-    <footer>
-
-        <p>
-            © 2026 Mac Recipe. All Rights Reserved.
-        </p>
-
-    </footer>
-
+    </div>
 </body>
 </html>
